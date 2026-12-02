@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Моя перша сторінка</title>
+    <style>
+        body {
+            background-color: lightblue;
+        }
+
+        img {
+            float: right;
+            width: 700px;
+            margin: 30px;
+        }
+
+        h1 {
+            animation: appearance 2s;
+        }
+
+        @keyframes appearance {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        button {
+            background-color: white;
+            padding: 10px;
+            border: 1px solid black;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <img src="photo.webp" alt="Ілюстрація">
+
+    <h1>Моя перша вебсторінка</h1>
+    <p>Мене звати Іван Черняков.</p>
+    <p>Мене цікавлять комп'ютерні науки, тому що я хочу розвиватися у сфері IT.</p>
+
+    <button>F3 – Комп'ютерні науки</button>
+    <button>Мої інтереси</button>
+</body>
+</html>
